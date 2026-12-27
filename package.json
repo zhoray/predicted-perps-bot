@@ -1,0 +1,7 @@
+{
+  "name": "predicted-perps-week-01-entry",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test node/test.mjs" }
+}
